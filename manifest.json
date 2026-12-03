@@ -1,0 +1,31 @@
+{
+  "name": "知識勇者：國小英文數學國語闖關",
+  "short_name": "知識勇者",
+  "description": "打怪答題學英文單字、九九乘法、注音！支援小一至國一雙引擎題庫、家長自訂段考匯入、三大職業、五世界百關、七階鍛造屋與錯題本，完美適配 iPad Mini 直橫式離線遊玩。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#E8DAB8",
+  "theme_color": "#6B4C35",
+  "lang": "zh-TW",
+  "icons": [
+    {
+      "src": "./icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/app-icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

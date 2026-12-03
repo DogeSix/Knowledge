@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="知識勇者" />
+  <meta name="theme-color" content="#6B4C35" />
+  <meta name="description" content="知識勇者：國小英文數學國語闖關 — 打怪答題學英文單字、九九乘法、注音！支援小一至國一雙引擎題庫、家長自訂段考匯入、五世界百關、七階鍛造屋與錯題本。" />
+  <title>知識勇者：國小英文數學國語闖關</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="./icons/app-icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- 頂部浮動通知 -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="app" class="app-root">
+    <!-- ==================== 1. 標題與 6 個存檔選擇畫面 ==================== -->
+    <section id="screen-title" class="screen active" aria-label="標題與選擇存檔">
+      <div class="title-sky-decor">
+        <div class="sun-orb"></div>
+        <div class="hill hill-left"></div>
+        <div class="hill hill-right"></div>
+        <div class="ground-strip"></div>
+      </div>
+
+      <div class="title-content">
+        <header class="title-header">
+          <h1 class="hero-logo">知識勇者</h1>
+          <p class="hero-subtitle">打怪答題學知識！答對拿經驗和寶物，打造最強裝備</p>
+          <div class="save-section-badge">選擇存檔</div>
+        </header>
+
+        <div id="save-slots-grid" class="save-slots-grid"></div>
+
+        <footer class="title-footer">
+          <div class="pledge-pill">🛡️ 無廣告・無內購・直橫雙向・完全離線</div>
+          <div class="title-util-btns">
+            <button type="button" id="btn-parent-bank" class="cream-util-btn highlight-parent-btn">👨‍👩‍👧 家長題庫</button>
+            <button type="button" id="btn-fullscreen" class="cream-util-btn">⛶ 全螢幕</button>
+            <button type="button" id="btn-volume" class="cream-util-btn">音效：中</button>
+            <button type="button" id="btn-voice-guide" class="cream-util-btn">語音說明</button>
+            <button type="button" id="btn-about" class="cream-util-btn">關於</button>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ==================== 2. 勇者之村（主城鎮畫面：支援橫式側欄＆直式底欄） ==================== -->
+    <section id="screen-town" class="screen" aria-label="勇者之村">
+      <canvas id="town-canvas" class="full-canvas"></canvas>
+
+      <!-- 左上角色狀態列 -->
+      <div class="town-hero-hud">
+        <div class="hud-top-line">
+          <strong id="town-hero-name">小勇</strong>
+          <span id="town-hero-lv" class="hud-lv-tag">Lv.1 劍士</span>
+          <span id="town-hero-grade" class="hud-grade-tag">國小一年級</span>
+        </div>
+        <div class="hud-exp-bar-wrap">
+          <div id="town-exp-fill" class="hud-exp-fill" style="width:0%"></div>
+          <span id="town-exp-text" class="hud-bar-label">EXP 0 / 60</span>
+        </div>
+        <div class="hud-stats-line">
+          <span>❤️ HP <strong id="town-hp-val">178</strong></span>
+          <span>⚔️ 攻擊 <strong id="town-atk-val">20</strong></span>
+          <span class="gold-chip">🪙 <strong id="town-gold-val">250</strong></span>
+        </div>
+      </div>
+
+      <!-- 城鎮招牌 -->
+      <div class="town-sign-badge">勇者之村</div>
+
+      <!-- 城鎮 7 大功能選單 -->
+      <nav class="town-right-menu" aria-label="城鎮選單">
+        <button type="button" class="town-menu-btn primary-adventure" data-action="go-map">
+          <strong>出發冒險</strong>
+          <small>選擇關卡和科目</small>
+        </button>
+        <button type="button" class="town-menu-btn" data-action="open-daily">
+          <div class="menu-title-row">
+            <strong>每日任務</strong>
+            <span id="daily-dot" class="red-dot" hidden></span>
+          </div>
+          <small>每天 3 個任務</small>
+        </button>
+        <button type="button" class="town-menu-btn" data-action="open-forge">
+          <strong>鍛造屋</strong>
+          <small>強化、打造裝備</small>
+        </button>
+        <button type="button" class="town-menu-btn" data-action="open-shop">
+          <strong>道具店</strong>
+          <small>購買藥水、強化石</small>
+        </button>
+        <button type="button" class="town-menu-btn" data-action="open-bag">
+          <strong>角色與設定</strong>
+          <small>能力・注音・段考題庫</small>
+        </button>
+        <button type="button" class="town-menu-btn" data-action="open-mistakes">
+          <strong>錯題本</strong>
+          <small>最近答錯的 10 題</small>
+        </button>
+        <button type="button" class="town-menu-btn subtle-exit" data-action="back-title">
+          <strong>存檔並回標題</strong>
+          <small>切換角色或調整音效</small>
+        </button>
+      </nav>
+    </section>
+
+    <!-- ==================== 3. 冒險地圖（5 世界 × 20 關 = 100 關） ==================== -->
+    <section id="screen-map" class="screen map-sand-bg" aria-label="冒險地圖">
+      <div class="parchment-board map-board">
+        <div class="board-floating-title">冒險地圖</div>
+
+        <div class="map-top-bar">
+          <p id="map-guide-text" class="map-guide-text">
+            已通關 0/100　每 5 關一隻 BOSS。攻擊力比「建議攻擊」低，就先去強化裝備或練等級。
+          </p>
+          <div class="subject-picker-inline" id="map-subject-picker"></div>
+        </div>
+
+        <!-- 5 個世界頁籤 -->
+        <div id="world-tabs" class="world-tabs-bar"></div>
+
+        <!-- 20 關卡格 -->
+        <div id="stage-grid" class="stage-grid"></div>
+
+        <div class="map-bottom-bar">
+          <button type="button" id="btn-map-back" class="cream-action-btn">← 回城鎮</button>
+          <div id="map-atk-summary" class="map-atk-summary">你的攻擊力：20　第 1 級題目</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. 2D 橫向捲軸闖關戰鬥畫面 ==================== -->
+    <section id="screen-battle" class="screen" aria-label="闖關戰鬥">
+      <canvas id="battle-canvas" class="full-canvas"></canvas>
+
+      <!-- 左上戰鬥 HUD -->
+      <div class="battle-hud-left">
+        <div class="bh-title">
+          <strong id="bh-name">小勇</strong>
+          <span id="bh-lv">Lv.1 劍士</span>
+        </div>
+        <div class="bh-bar hp-bar">
+          <div id="bh-hp-fill" class="bh-fill hp-fill" style="width:100%"></div>
+          <span id="bh-hp-txt">HP 178 / 178</span>
+        </div>
+        <div class="bh-bar exp-bar">
+          <div id="bh-exp-fill" class="bh-fill exp-fill" style="width:0%"></div>
+          <span id="bh-exp-txt">EXP 0%</span>
+        </div>
+        <div class="bh-items-row">
+          <span class="bh-chip">🪙 <strong id="bh-gold">250</strong></span>
+          <span class="bh-chip">🧪 × <strong id="bh-potions">5</strong></span>
+        </div>
+      </div>
+
+      <!-- 正上方關卡膠囊與 BOSS 血條 -->
+      <div class="battle-hud-center">
+        <div id="bh-stage-pill" class="stage-pill">1-1 翠葉森林・綜合</div>
+        <div id="bh-progress-txt" class="stage-sub-progress">已打倒 0 / 5 隻怪物</div>
+        <div id="bh-boss-bar-wrap" class="boss-hp-wrap" hidden>
+          <div id="bh-boss-fill" class="boss-hp-fill" style="width:100%"></div>
+          <span id="bh-boss-label">BOSS 蘑菇大王</span>
+        </div>
+      </div>
+
+      <!-- 右上暫停鈕 -->
+      <button type="button" id="btn-battle-pause" class="pause-circle-btn" aria-label="暫停">||</button>
+
+      <!-- 左下虛擬搖桿 -->
+      <div id="joystick-zone" class="joystick-zone" aria-label="移動搖桿">
+        <div class="joystick-base">
+          <span class="joy-arrow joy-left">◀</span>
+          <span class="joy-arrow joy-right">▶</span>
+          <div id="joystick-stick" class="joystick-stick"></div>
+        </div>
+      </div>
+
+      <!-- 右下動作按鈕群 -->
+      <div class="battle-controls-right">
+        <button type="button" id="btn-act-potion" class="act-btn potion-btn">
+          <span class="act-icon">🧪</span>
+          <small id="act-potion-count">×5</small>
+        </button>
+        <button type="button" id="btn-act-ult" class="act-btn ult-btn">
+          <strong>大招</strong>
+          <small id="act-ult-pct">45%</small>
+        </button>
+        <button type="button" id="btn-act-jump" class="act-btn jump-btn">
+          <strong>跳</strong>
+        </button>
+        <button type="button" id="btn-act-attack" class="act-btn attack-btn">
+          <strong>攻擊</strong>
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== MODALS（所有彈出視窗） ==================== -->
+
+  <!-- 建立新角色 -->
+  <div id="modal-create" class="modal-backdrop" hidden>
+    <div class="parchment-modal wide-modal">
+      <div class="board-floating-title">建立新角色</div>
+      <button type="button" class="modal-close-btn" data-close="modal-create">關閉 ✕</button>
+
+      <div class="create-grid">
+        <div class="create-left">
+          <div class="avatar-stage-box">
+            <canvas id="create-avatar-canvas" width="130" height="130"></canvas>
+            <div id="create-class-desc" class="class-desc-tip"></div>
+          </div>
+
+          <label class="field-label">勇者名字</label>
+          <div class="name-input-row">
+            <input type="text" id="input-hero-name" maxlength="8" value="小勇" placeholder="輸入名字" />
+            <button type="button" id="btn-rand-name" class="cream-action-btn small-btn">🎲 隨機</button>
+          </div>
+        </div>
+
+        <div class="create-right">
+          <label class="field-label">選擇職業（三種專屬數值特性與大招）</label>
+          <div id="create-class-list" class="choice-pills-row"></div>
+
+          <label class="field-label">選擇年級（小一～國一共 7 個年級，城鎮內可隨時變更）</label>
+          <div id="create-grade-list" class="grade-pills-grid"></div>
+
+          <label class="field-label">預設出題科目（每次進關卡前也能自由切換）</label>
+          <div id="create-subject-list" class="choice-pills-row"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer-center">
+        <button type="button" id="btn-confirm-create" class="yellow-cta-btn large-cta">✨ 建立角色，開始冒險！</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 打怪答題 / BOSS 細心挑戰視窗 -->
+  <div id="modal-quiz" class="modal-backdrop" hidden>
+    <div id="quiz-layout-wrap" class="quiz-layout-wrap">
+      <div class="parchment-modal quiz-modal">
+        <div class="quiz-top-row">
+          <div class="quiz-tags-left">
+            <span id="quiz-subject-badge" class="subject-badge">英文</span>
+            <button type="button" id="btn-quiz-listen" class="listen-btn" hidden>▶ 聽聽看</button>
+            <button type="button" id="btn-toggle-scratch" class="scratch-toggle-btn" hidden>✏️ 計算紙</button>
+            <span id="quiz-streak-badge" class="streak-badge" hidden>🔥 連對 2 題</span>
+          </div>
+          <div id="quiz-reward-hint" class="quiz-reward-hint">打倒 綠葉精！答對拿獎勵</div>
+        </div>
+
+        <div id="quiz-prompt" class="quiz-prompt"></div>
+
+        <!-- 視覺題卡區 -->
+        <div id="quiz-visual-box" class="quiz-visual-box" hidden></div>
+
+        <!-- 4 選 1 選項按鈕 -->
+        <div id="quiz-choices" class="quiz-choices-grid"></div>
+      </div>
+
+      <!-- iPad Mini 手寫直式計算紙 -->
+      <div id="scratchpad-panel" class="parchment-modal scratchpad-panel" hidden>
+        <div class="scratch-header">
+          <strong>✏️ 計算草稿紙（可列直式慢慢算）</strong>
+          <div class="scratch-tools">
+            <button type="button" id="btn-scratch-clear" class="cream-action-btn small-btn">清空</button>
+          </div>
+        </div>
+        <canvas id="scratch-canvas" class="scratch-canvas"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- 答錯詳細解析視窗 -->
+  <div id="modal-wrong" class="modal-backdrop" hidden>
+    <div class="parchment-modal medium-modal">
+      <div class="board-floating-title wrong-title">答題解析（獲得 20% 經驗・已收錄錯題本）</div>
+      <div class="wrong-body">
+        <p id="wrong-q-text" class="wrong-q-text"></p>
+        <div class="wrong-ans-compare">
+          <div class="ans-pill wrong-choice">你的選擇：<strong id="wrong-your-ans"></strong></div>
+          <div class="ans-pill right-choice">正確答案：<strong id="wrong-right-ans"></strong></div>
+        </div>
+        <div class="explanation-card">
+          <div class="exp-header">
+            <strong>💡 簡明白話解說：</strong>
+            <button type="button" id="btn-wrong-listen" class="listen-btn small-listen" hidden>▶ 聽聽看</button>
+          </div>
+          <p id="wrong-exp-text"></p>
+        </div>
+      </div>
+      <div class="modal-footer-center">
+        <button type="button" id="btn-wrong-continue" class="yellow-cta-btn">記住了，繼續冒險！</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 過關結算 & BOSS S/A/B/C 評價與寶箱視窗 -->
+  <div id="modal-result" class="modal-backdrop" hidden>
+    <div class="parchment-modal medium-modal">
+      <div id="result-title-badge" class="board-floating-title">關卡完成！</div>
+      <div class="result-body">
+        <div id="result-stars" class="result-stars">★★★</div>
+        <div id="result-boss-rank" class="boss-rank-pill" hidden>魔王評價：S</div>
+        <div id="result-chest-card" class="boss-chest-card" hidden></div>
+        <div id="result-lvup-banner" class="lvup-banner" hidden>🎉 等級提升！體力與攻擊力大幅上升！</div>
+        <div id="result-rewards-list" class="rewards-grid"></div>
+      </div>
+      <div class="modal-footer-row">
+        <button type="button" id="btn-res-town" class="cream-action-btn">回勇者之村</button>
+        <button type="button" id="btn-res-map" class="cream-action-btn">冒險地圖</button>
+        <button type="button" id="btn-res-next" class="yellow-cta-btn">挑戰下一關 →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 鍛造屋視窗 -->
+  <div id="modal-forge" class="modal-backdrop" hidden>
+    <div class="parchment-modal xl-modal">
+      <div class="board-floating-title">鍛造屋</div>
+      <button type="button" class="modal-close-btn" data-close="modal-forge">關閉 ✕</button>
+      <p class="forge-rule-line">
+        稀有度：白 → 綠 → 藍 → 紅 → 紫 → 金 → 虹，強化 +7 起可能失敗，每失敗一次，下次成功率 +5%。
+      </p>
+      <div id="forge-rows" class="forge-rows-list"></div>
+    </div>
+  </div>
+
+  <!-- 道具店視窗 -->
+  <div id="modal-shop" class="modal-backdrop" hidden>
+    <div class="parchment-modal wide-modal">
+      <div class="board-floating-title">道具店</div>
+      <button type="button" class="modal-close-btn" data-close="modal-shop">關閉 ✕</button>
+      <div class="shop-balance-bar">
+        <span>持有金幣：🪙 <strong id="shop-gold">0</strong></span>
+        <span>持有紅藥水：🧪 <strong id="shop-potions">0</strong></span>
+        <span>持有強化石：💎 <strong id="shop-stones">0</strong></span>
+      </div>
+      <div id="shop-items-grid" class="shop-grid"></div>
+    </div>
+  </div>
+
+  <!-- 每日任務視窗 -->
+  <div id="modal-daily" class="modal-backdrop" hidden>
+    <div class="parchment-modal wide-modal">
+      <div class="board-floating-title">每日任務</div>
+      <button type="button" class="modal-close-btn" data-close="modal-daily">關閉 ✕</button>
+      <p class="forge-rule-line">依據本機日期每天自動重置 3 個任務，完成即可領取豐厚金幣與強化石！</p>
+      <div id="daily-list" class="forge-rows-list"></div>
+    </div>
+  </div>
+
+  <!-- 角色與背包設定視窗（含年級切換、一年級注音顯示開關、家長題庫快捷入口） -->
+  <div id="modal-bag" class="modal-backdrop" hidden>
+    <div class="parchment-modal xl-modal">
+      <div class="board-floating-title">角色・設定與背包</div>
+      <button type="button" class="modal-close-btn" data-close="modal-bag">關閉 ✕</button>
+      <div class="bag-layout">
+        <div class="bag-hero-card">
+          <canvas id="bag-avatar-canvas" width="115" height="115"></canvas>
+          <div id="bag-hero-summary" class="bag-hero-summary"></div>
+
+          <div class="bag-grade-switch">
+            <label>📚 題庫年級設定：</label>
+            <select id="bag-grade-select"></select>
+
+            <label style="display:block;margin-top:8px">🔤 一年級注音顯示模式：</label>
+            <select id="bag-zhuyin-select">
+              <option value="auto">自動（小一預設開啟注音＋聽聽看）</option>
+              <option value="on">強制開啟（所有年級皆標示右側注音）</option>
+              <option value="off">關閉注音標示</option>
+            </select>
+
+            <button type="button" id="btn-bag-open-custom" class="yellow-cta-btn small-btn" style="width:100%;margin-top:10px">
+              👨‍👩‍👧 家長自訂學校段考題庫
+            </button>
+          </div>
+        </div>
+        <div class="bag-mats-panel">
+          <h4>🎒 冒險素材庫存</h4>
+          <div id="bag-mats-grid" class="bag-mats-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 家長自訂題庫匯入視窗（支援 JSON / CSV / 快速單字對照！） -->
+  <div id="modal-custom-bank" class="modal-backdrop" hidden>
+    <div class="parchment-modal xl-modal">
+      <div class="board-floating-title">👨‍👩‍👧 家長自訂段考題庫（JSON / CSV）</div>
+      <button type="button" class="modal-close-btn" data-close="modal-custom-bank">關閉 ✕</button>
+
+      <div class="custom-bank-top">
+        <label class="priority-toggle-label">
+          <input type="checkbox" id="chk-custom-priority" checked />
+          <span><strong>優先出「家長自訂段考題庫」</strong>（打怪時優先練習學校當週考試範圍！）</span>
+        </label>
+        <span id="custom-bank-count" class="custom-count-pill">目前已載入 0 題</span>
+      </div>
+
+      <div class="custom-bank-grid">
+        <div class="custom-import-col">
+          <label class="field-label">方式 A：直接貼上單字表或 CSV 題目（最快速！）</label>
+          <textarea id="txt-custom-paste" rows="6" class="custom-textarea" placeholder="超簡單單字模式（每行：英文,中文）：&#10;library,圖書館&#10;hospital,醫院&#10;Wednesday,星期三&#10;umbrella,雨傘&#10;&#10;或貼上完整 CSV：科目,題目,正確答案,錯誤1,錯誤2,錯誤3,解說"></textarea>
+          <div class="voice-test-row">
+            <button type="button" id="btn-import-paste" class="yellow-cta-btn small-btn">➕ 匯入上方題目</button>
+            <label class="cream-action-btn small-btn file-label">
+              📂 上傳 .csv / .json 檔
+              <input type="file" id="input-custom-file" accept=".csv,.json,.txt" hidden />
+            </label>
+            <button type="button" id="btn-download-template" class="cream-action-btn small-btn">📥 下載 CSV 範本</button>
+            <button type="button" id="btn-clear-custom" class="cream-action-btn small-btn danger-outline">🗑️ 清空題庫</button>
+          </div>
+        </div>
+
+        <div class="custom-preview-col">
+          <label class="field-label">📋 已載入題目預覽（前 15 題）</label>
+          <div id="custom-preview-list" class="custom-preview-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 錯題本視窗（最近答錯的 10 題 FIFO） -->
+  <div id="modal-mistakes" class="modal-backdrop" hidden>
+    <div class="parchment-modal xl-modal">
+      <div class="board-floating-title">錯題本（最近答錯的 10 題）</div>
+      <button type="button" class="modal-close-btn" data-close="modal-mistakes">關閉 ✕</button>
+      <p class="forge-rule-line">自動保留最近答錯的 10 道題目與白話解說，點擊「再練一次」答對即可銷錯！</p>
+      <div id="mistakes-list" class="mistakes-list"></div>
+    </div>
+  </div>
+
+  <!-- 戰鬥暫停 -->
+  <div id="modal-pause" class="modal-backdrop" hidden>
+    <div class="parchment-modal small-modal">
+      <div class="board-floating-title">遊戲暫停</div>
+      <div class="pause-actions">
+        <button type="button" id="btn-pause-volume" class="cream-action-btn">音效：中</button>
+        <button type="button" id="btn-pause-resume" class="yellow-cta-btn">▶ 繼續戰鬥</button>
+        <button type="button" id="btn-pause-retreat" class="cream-action-btn danger-outline">🏳️ 返回勇者之村</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 語音說明視窗 -->
+  <div id="modal-voice" class="modal-backdrop" hidden>
+    <div class="parchment-modal medium-modal">
+      <div class="board-floating-title">語音說明</div>
+      <button type="button" class="modal-close-btn" data-close="modal-voice">關閉 ✕</button>
+      <div class="info-prose">
+        <p>🔊 <strong>手動點擊才發音</strong>：英文題與開啟注音輔助的題目附有藍色「<strong>▶ 聽聽看</strong>」按鈕，只有點擊按鈕才會朗讀，絕不自動念題干擾作答。</p>
+        <p>🎚️ <strong>獨立語音通道</strong>：即使將遊戲音效調為「關」，點擊「▶ 聽聽看」依然會正常發聲（請確認 iPad Mini 側邊實體音量未靜音）。</p>
+        <div id="voice-status-box" class="voice-status-box"></div>
+        <div class="voice-test-row">
+          <button type="button" id="btn-test-en" class="listen-btn">▶ 測試英文發音 (Whale)</button>
+          <button type="button" id="btn-test-zh" class="listen-btn">▶ 測試中文發音 (知識勇者)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 關於與存檔備份視窗 -->
+  <div id="modal-about" class="modal-backdrop" hidden>
+    <div class="parchment-modal medium-modal">
+      <div class="board-floating-title">關於《知識勇者》</div>
+      <button type="button" class="modal-close-btn" data-close="modal-about">關閉 ✕</button>
+      <div class="info-prose">
+        <p>⚔️ <strong>專為 iPad Mini 與國小～國一學童設計的打怪答題 RPG</strong></p>
+        <ul>
+          <li><strong>雙引擎出題架構</strong>：動態無限數學／BOSS 演算法生成器 ＋ 小一至國一標準 JSON 題庫 ＋ 家長自訂段考範圍匯入。</li>
+          <li><strong>5 個世界、100 個關卡、20 隻細心挑戰 BOSS、7 階稀有度鍛造屋、6 個獨立存檔</strong>。</li>
+          <li><strong>直橫雙向完美適配</strong>：無論橫放雙手操控或直立手持皆有專屬人體工學排版。</li>
+          <li><strong>iPad Mini 全螢幕秘訣</strong>：在 Safari 點擊右上角「分享」→「<strong>加入主畫面</strong>」，即可變身 100% 無網址列全螢幕離線 App！</li>
+        </ul>
+        <div class="backup-row">
+          <button type="button" id="btn-export-saves" class="cream-action-btn small-btn">📤 匯出備份全部存檔</button>
+          <label class="cream-action-btn small-btn file-label">
+            📥 匯入還原存檔
+            <input type="file" id="input-import-saves" accept=".json" hidden />
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./audio.js"></script>
+  <script src="./data.js"></script>
+  <script src="./data/questions/staticBundle.js"></script>
+  <script src="./mathGenerator.js"></script>
+  <script src="./bossGenerator.js"></script>
+  <script src="./questions.js"></script>
+  <script src="./engine.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
