@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "zh_g1_zy_1",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "這個字的注音是哪一個？",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄒㄧㄠˋ",
+      "ㄇㄨˋ",
+      "ㄉㄚˋ",
+      "ㄇㄨˇ"
+    ],
+    "answerIndex": 1,
+    "explanation": "「木」（樹木）的注音是四聲「ㄇㄨˋ」。",
+    "kaitiChar": "木"
+  },
+  {
+    "id": "zh_g1_zy_2",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "這個字的注音是哪一個？",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄏㄞˋ",
+      "ㄗㄥ",
+      "ㄏㄞˇ",
+      "ㄨㄞˋ"
+    ],
+    "answerIndex": 2,
+    "explanation": "「海」（大海）的注音是三聲「ㄏㄞˇ」。",
+    "kaitiChar": "海"
+  },
+  {
+    "id": "zh_g1_zy_3",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "這個字的注音是哪一個？",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄘㄨㄣ",
+      "ㄔㄨㄥ",
+      "ㄕㄨㄣ",
+      "ㄔㄨㄣ"
+    ],
+    "answerIndex": 3,
+    "explanation": "「春」（春天）是翹舌音「ㄔㄨㄣ」。",
+    "kaitiChar": "春"
+  },
+  {
+    "id": "zh_g1_zy_4",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "這個字的注音是哪一個？",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄈㄥ",
+      "ㄈㄣ",
+      "ㄏㄨㄥ",
+      "ㄈㄥˋ"
+    ],
+    "answerIndex": 0,
+    "explanation": "「風」（微風）韻母是ㄥ，讀作「ㄈㄥ」。",
+    "kaitiChar": "風"
+  },
+  {
+    "id": "zh_g1_zy_5",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "這個字的注音是哪一個？",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄌㄧㄥˊ",
+      "ㄌㄧㄣˊ",
+      "ㄋㄧㄣˊ",
+      "ㄌㄧㄣˇ"
+    ],
+    "answerIndex": 1,
+    "explanation": "雙木「林」是ㄣ韻，讀作「ㄌㄧㄣˊ」。",
+    "kaitiChar": "林"
+  },
+  {
+    "id": "zh_g1_zy_6",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "這個字的注音是哪一個？",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄒㄧㄣ",
+      "ㄑㄧㄥ",
+      "ㄒㄧㄥ",
+      "ㄒㄧㄥˋ"
+    ],
+    "answerIndex": 2,
+    "explanation": "「星」（星星）韻母是ㄥ，讀作「ㄒㄧㄥ」。",
+    "kaitiChar": "星"
+  },
+  {
+    "id": "zh_g1_zy_7",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "這個字的注音是哪一個？",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄒㄧㄥ",
+      "ㄑㄧㄣ",
+      "ㄒㄧㄣˋ",
+      "ㄒㄧㄣ"
+    ],
+    "answerIndex": 3,
+    "explanation": "「心」（愛心）韻母是ㄣ，讀作「ㄒㄧㄣ」。",
+    "kaitiChar": "心"
+  },
+  {
+    "id": "zh_g1_zy_8",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "這個字的注音是哪一個？",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄕㄢ",
+      "ㄙㄢ",
+      "ㄕㄤ",
+      "ㄙㄤ"
+    ],
+    "answerIndex": 0,
+    "explanation": "「山」是翹舌音「ㄕㄢ」。",
+    "kaitiChar": "山"
+  },
+  {
+    "id": "zh_g1_zy_9",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "這個字的注音是哪一個？",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄔㄠˇ",
+      "ㄘㄠˇ",
+      "ㄗㄠˇ",
+      "ㄙㄠˇ"
+    ],
+    "answerIndex": 1,
+    "explanation": "「草」（小草）是平舌音三聲「ㄘㄠˇ」。",
+    "kaitiChar": "草"
+  },
+  {
+    "id": "zh_g1_zy_10",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "這個字的注音是哪一個？",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄗㄨˊ",
+      "ㄓㄨˇ",
+      "ㄔㄨˊ",
+      "ㄓㄨˊ"
+    ],
+    "answerIndex": 3,
+    "explanation": "「竹」（竹子）讀作二聲「ㄓㄨˊ」。",
+    "kaitiChar": "竹"
+  },
+  {
+    "id": "zh_g1_zy_11",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "這個字的注音是哪一個？",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄆㄥˊ",
+      "ㄆㄣˊ",
+      "ㄈㄥˊ",
+      "ㄆㄥˇ"
+    ],
+    "answerIndex": 0,
+    "explanation": "「朋」（朋友）韻母是ㄥ，讀作「ㄆㄥˊ」。",
+    "kaitiChar": "朋"
+  },
+  {
+    "id": "zh_g1_zy_12",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "這個字的注音是哪一個？",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄌㄧㄠˇ",
+      "ㄋㄧㄠˇ",
+      "ㄋㄧㄠˋ",
+      "ㄇㄧㄠˇ"
+    ],
+    "answerIndex": 1,
+    "explanation": "「鳥」（小鳥）聲母是ㄋ，讀作「ㄋㄧㄠˇ」。",
+    "kaitiChar": "鳥"
+  },
+  {
+    "id": "zh_g2_zy_13",
+    "grade": 2,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄕㄣ",
+      "ㄙㄥ",
+      "ㄕㄥ",
+      "ㄙㄣ"
+    ],
+    "answerIndex": 3,
+    "explanation": "三木「森」是平舌音ㄙ配ㄣ，讀作「ㄙㄣ」。",
+    "kaitiChar": "森"
+  },
+  {
+    "id": "zh_g2_zy_14",
+    "grade": 2,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄔㄨㄤ",
+      "ㄘㄨㄤ",
+      "ㄔㄨㄢ",
+      "ㄕㄨㄤ"
+    ],
+    "answerIndex": 0,
+    "explanation": "「窗」（窗戶）韻母是ㄤ，讀作「ㄔㄨㄤ」。",
+    "kaitiChar": "窗"
+  },
+  {
+    "id": "zh_g2_zy_15",
+    "grade": 2,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄘㄨㄢˊ",
+      "ㄔㄨㄢˊ",
+      "ㄔㄨㄤˊ",
+      "ㄕㄨㄢˊ"
+    ],
+    "answerIndex": 1,
+    "explanation": "「船」（小船）讀作「ㄔㄨㄢˊ」。",
+    "kaitiChar": "船"
+  },
+  {
+    "id": "zh_g2_zy_16",
+    "grade": 2,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄌㄨㄢˇ",
+      "ㄋㄢˇ",
+      "ㄋㄨㄢˇ",
+      "ㄖㄨㄢˇ"
+    ],
+    "answerIndex": 2,
+    "explanation": "溫「暖」聲母是ㄋ，讀作「ㄋㄨㄢˇ」。",
+    "kaitiChar": "暖"
+  },
+  {
+    "id": "zh_g2_zy_17",
+    "grade": 2,
+    "subject": "chinese",
+    "difficulty": 2,
+    "prompt": "這個字的注音是哪一個？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "ㄧㄥˇ",
+      "ㄩㄥˋ",
+      "ㄖㄨㄥˇ",
+      "ㄩㄥˇ"
+    ],
+    "answerIndex": 3,
+    "explanation": "「勇」（知識勇者）讀作三聲「ㄩㄥˇ」。",
+    "kaitiChar": "勇"
+  },
+  {
+    "id": "zh_g1_q_1",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "一（  ）可愛的小鳥，括號裡要填哪一個量詞？",
+    "ttsText": "一什麼可愛的小鳥，括號裡要填哪一個量詞？",
+    "imageOrEmoji": "",
+    "options": [
+      "本",
+      "把",
+      "張",
+      "隻"
+    ],
+    "answerIndex": 3,
+    "explanation": "形容小鳥通常使用量詞「一隻小鳥」。"
+  },
+  {
+    "id": "zh_g1_q_2",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "一（  ）好看的故事書，括號裡要填哪一個量詞？",
+    "ttsText": "一什麼好看的故事書，括號裡要填哪一個量詞？",
+    "imageOrEmoji": "",
+    "options": [
+      "本",
+      "隻",
+      "朵",
+      "雙"
+    ],
+    "answerIndex": 0,
+    "explanation": "書本的量詞是「一本書」。"
+  },
+  {
+    "id": "zh_g1_q_3",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "一（  ）美麗的小紅花，括號裡要填哪一個量詞？",
+    "ttsText": "一什麼美麗的小紅花，括號裡要填哪一個量詞？",
+    "imageOrEmoji": "",
+    "options": [
+      "台",
+      "朵",
+      "件",
+      "條"
+    ],
+    "answerIndex": 1,
+    "explanation": "花朵與雲朵常用量詞「一朵」。"
+  },
+  {
+    "id": "zh_g1_q_4",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "一（  ）香甜的紅蘋果，括號裡要填哪一個量詞？",
+    "ttsText": "一什麼香甜的紅蘋果，括號裡要填哪一個量詞？",
+    "imageOrEmoji": "",
+    "options": [
+      "張",
+      "把",
+      "顆",
+      "雙"
+    ],
+    "answerIndex": 2,
+    "explanation": "圓形水果常用量詞「一顆蘋果」。"
+  },
+  {
+    "id": "zh_g1_q_5",
+    "grade": 1,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "「大」的相反詞是哪一個字？",
+    "ttsText": "「大」的相反詞是哪一個字？",
+    "imageOrEmoji": "",
+    "options": [
+      "多",
+      "高",
+      "長",
+      "小"
+    ],
+    "answerIndex": 3,
+    "explanation": "「大」和「小」是意思相反的詞。"
+  },
+  {
+    "id": "zh_g2_q_1",
+    "grade": 2,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "「河、海、洗、泳」這幾個字共同的部首是什麼？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "水部（氵）",
+      "木部",
+      "火部",
+      "心部"
+    ],
+    "answerIndex": 0,
+    "explanation": "左邊有「氵（三點水）」的字屬於「水部」，大多與水有關。"
+  },
+  {
+    "id": "zh_g2_q_2",
+    "grade": 2,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "「想、念、忘、急」這幾個字共同的部首是什麼？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "口部",
+      "心部",
+      "手部",
+      "日部"
+    ],
+    "answerIndex": 1,
+    "explanation": "字底有「心」的字屬於「心部」，多與心情、思考有關。"
+  },
+  {
+    "id": "zh_g2_q_3",
+    "grade": 2,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "媽媽買了一（  ）新布鞋給我。",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "隻",
+      "把",
+      "雙",
+      "本"
+    ],
+    "answerIndex": 2,
+    "explanation": "鞋子、襪子、筷子成對出現，使用量詞「一雙」。"
+  },
+  {
+    "id": "zh_g2_q_4",
+    "grade": 2,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "「炎熱」的相反詞是哪一個？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "溫暖",
+      "熱鬧",
+      "明亮",
+      "寒冷"
+    ],
+    "answerIndex": 3,
+    "explanation": "「炎熱」形容非常熱，相反詞是「寒冷」。"
+  },
+  {
+    "id": "zh_g2_q_5",
+    "grade": 2,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "「花、草、芽、苗」共同的部首是什麼？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "艸部（艹）",
+      "竹部",
+      "木部",
+      "土部"
+    ],
+    "answerIndex": 0,
+    "explanation": "上方有草字頭「艹」的字屬於「艸部」。"
+  },
+  {
+    "id": "zh_g2_q_6",
+    "grade": 2,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "弟弟（  ）房間裡看繪本。空格應填入哪個字？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "再",
+      "在",
+      "左",
+      "才"
+    ],
+    "answerIndex": 1,
+    "explanation": "表示位於某處用「在」；「再見、再一次」才用「再」。"
+  },
+  {
+    "id": "zh_g3_q_1",
+    "grade": 3,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "今天天氣真（  ）朗，萬里無雲！",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "睛",
+      "晴",
+      "請",
+      "清"
+    ],
+    "answerIndex": 1,
+    "explanation": "與太陽好天氣有關，選日部的「晴」；目部「睛」指眼睛。"
+  },
+  {
+    "id": "zh_g3_q_2",
+    "grade": 3,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "看書要保持適當距離，好好愛護眼（  ）。",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "晴",
+      "情",
+      "睛",
+      "請"
+    ],
+    "answerIndex": 2,
+    "explanation": "眼睛和視覺有關，選目部的「睛」。"
+  },
+  {
+    "id": "zh_g3_q_3",
+    "grade": 3,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "成語「守株待（  ）」比喻不知變通，空格是什麼字？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "免",
+      "虎",
+      "鳥",
+      "兔"
+    ],
+    "answerIndex": 3,
+    "explanation": "農夫守著樹樁等待撞樹的野兔，寫作「守株待兔」。"
+  },
+  {
+    "id": "zh_g3_q_4",
+    "grade": 3,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "成語「畫蛇添（  ）」比喻多此一舉反而壞事，空格應填？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "足",
+      "手",
+      "頭",
+      "尾"
+    ],
+    "answerIndex": 0,
+    "explanation": "畫好了蛇卻多畫上腳，稱為「畫蛇添足」。"
+  },
+  {
+    "id": "zh_g3_q_5",
+    "grade": 3,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "這條山澗溪水非常（  ）澈，看得到水底小魚。",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "青",
+      "清",
+      "請",
+      "情"
+    ],
+    "answerIndex": 1,
+    "explanation": "形容水乾淨透明，選水部的「清澈」。"
+  },
+  {
+    "id": "zh_g3_q_6",
+    "grade": 3,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "放學離開前，我們向老師說：「老師明天（  ）見！」",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "在",
+      "才",
+      "再",
+      "存"
+    ],
+    "answerIndex": 2,
+    "explanation": "表示下一次又見面，使用「再見」的「再」。"
+  },
+  {
+    "id": "zh_g3_q_7",
+    "grade": 3,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "「專心」的相近詞是哪一個？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "分心",
+      "粗心",
+      "傷心",
+      "專注"
+    ],
+    "answerIndex": 3,
+    "explanation": "「專心」與「專注」都有集中精神的意思。"
+  },
+  {
+    "id": "zh_g4_q_1",
+    "grade": 4,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "比喻見識狹小、只看見眼前一小片天地，是哪一個成語？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "海闊天空",
+      "一馬當先",
+      "井底之蛙",
+      "胸有成竹"
+    ],
+    "answerIndex": 2,
+    "explanation": "住在井底的青蛙只能看到井口大的天空，故稱「井底之蛙」。"
+  },
+  {
+    "id": "zh_g4_q_2",
+    "grade": 4,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "參加淨灘既能保護海洋又能運動健身，真是（  ）！",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "半途而廢",
+      "亡羊補牢",
+      "七上八下",
+      "一舉兩得"
+    ],
+    "answerIndex": 3,
+    "explanation": "做一件事同時獲得兩種好處，稱為「一舉兩得」。"
+  },
+  {
+    "id": "zh_g4_q_3",
+    "grade": 4,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "做事情如果遇到小挫折就放棄，叫做「（  ）」。",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "半途而廢",
+      "全力以赴",
+      "持之以恆",
+      "水落石出"
+    ],
+    "answerIndex": 0,
+    "explanation": "走到一半就停止不做，稱為「半途而廢」。"
+  },
+  {
+    "id": "zh_g4_q_4",
+    "grade": 4,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "下列「  」中的字，哪一個用法完全正確？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "大步奔「泡」",
+      "吃得飽「飽」的",
+      "吹肥皂「跑」",
+      "穿棉「飽」保暖"
+    ],
+    "answerIndex": 1,
+    "explanation": "食部「飽」、足部「跑」、水部「泡」、衣部「袍」。"
+  },
+  {
+    "id": "zh_g4_q_5",
+    "grade": 4,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "「雖然外頭下著雨，（  ）大家依然準時集合。」空格應填？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "因為",
+      "如果",
+      "但是",
+      "只要"
+    ],
+    "answerIndex": 2,
+    "explanation": "「雖然……但是……」為轉折複句。"
+  },
+  {
+    "id": "zh_g4_q_6",
+    "grade": 4,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "成語「亡羊補牢」的意思最接近下列哪一項？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "把羊關進牢房",
+      "做事非常粗心",
+      "形容跑得飛快",
+      "出問題後及時補救還來得及"
+    ],
+    "answerIndex": 3,
+    "explanation": "羊走失後趕快修補羊圈，比喻犯錯後及時補救。"
+  },
+  {
+    "id": "zh_g5_q_1",
+    "grade": 5,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "「彎彎的月亮像一艘金色的小船。」使用了哪一種修辭法？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "誇飾法",
+      "設問法",
+      "排比法",
+      "譬喻法"
+    ],
+    "answerIndex": 3,
+    "explanation": "用「像」把彎月比喻成小船，屬於「譬喻法」。"
+  },
+  {
+    "id": "zh_g5_q_2",
+    "grade": 5,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "「微風溫柔地唱著歌，輕輕喚醒花朵。」使用了哪一種修辭法？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "擬人法（轉化）",
+      "映襯法",
+      "頂真法",
+      "借代法"
+    ],
+    "answerIndex": 0,
+    "explanation": "賦予微風「唱歌、喚醒」等人的動作，屬於「擬人法」。"
+  },
+  {
+    "id": "zh_g5_q_3",
+    "grade": 5,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "比賽前他已練習上百次，上台時自然（  ），毫不怯場。",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "手忙腳亂",
+      "胸有成竹",
+      "不知所措",
+      "臨時抱佛腳"
+    ],
+    "answerIndex": 1,
+    "explanation": "「胸有成竹」比喻做事之前已有完整把握。"
+  },
+  {
+    "id": "zh_g5_q_4",
+    "grade": 5,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "在颱風來臨前先做好防颱準備，可用哪一個成語形容？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "亡羊補牢",
+      "畫餅充飢",
+      "未雨綢繆",
+      "掩耳盜鈴"
+    ],
+    "answerIndex": 2,
+    "explanation": "「未雨綢繆」指事先做好防範準備。"
+  },
+  {
+    "id": "zh_g5_q_5",
+    "grade": 5,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "假日的老街上，來往遊客（  ），非常熱鬧。",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "鴉雀無聲",
+      "門可羅雀",
+      "荒無人煙",
+      "絡繹不絕"
+    ],
+    "answerIndex": 3,
+    "explanation": "「絡繹不絕」形容人馬往來接連不斷。"
+  },
+  {
+    "id": "zh_g5_q_6",
+    "grade": 5,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "「教室裡安靜得連一根針掉在地上都聽得見！」屬於何種修辭？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "誇飾法",
+      "譬喻法",
+      "對偶法",
+      "層遞法"
+    ],
+    "answerIndex": 0,
+    "explanation": "故意誇大安靜程度，屬於「誇飾法」。"
+  },
+  {
+    "id": "zh_g6_q_1",
+    "grade": 6,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "在他人最困難急需時伸出援手，稱為「（  ）」？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "雪中送炭",
+      "錦上添花",
+      "落井下石",
+      "袖手旁觀"
+    ],
+    "answerIndex": 0,
+    "explanation": "下雪天送炭取暖，比喻急難時給予實質援助。"
+  },
+  {
+    "id": "zh_g6_q_2",
+    "grade": 6,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "下列四個成語中，哪一個「完全沒有」錯別字？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "迫不急待",
+      "迫不及待",
+      "再接再勵",
+      "穿流不息"
+    ],
+    "answerIndex": 1,
+    "explanation": "正確寫法：迫不「及」待、再接再「厲」、「川」流不息。"
+  },
+  {
+    "id": "zh_g6_q_3",
+    "grade": 6,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "「敗草裡的鮮花」將敗草與鮮花對比並置，屬於什麼修辭？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "譬喻法",
+      "設問法",
+      "映襯法",
+      "回文法"
+    ],
+    "answerIndex": 2,
+    "explanation": "將兩種相反相對事物並列對照，稱為「映襯法」。"
+  },
+  {
+    "id": "zh_g6_q_4",
+    "grade": 6,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "「勇氣是什麼？勇氣是跌倒後再站起來的力量。」屬於哪種設問？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "激問",
+      "懸問",
+      "誇飾",
+      "提問"
+    ],
+    "answerIndex": 3,
+    "explanation": "自問自答以引起讀者注意的設問稱為「提問」。"
+  },
+  {
+    "id": "zh_g6_q_5",
+    "grade": 6,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "經過仔細調查，整件事終於（  ），真相大白。",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "水落石出",
+      "石沉大海",
+      "撲朔迷離",
+      "不了了之"
+    ],
+    "answerIndex": 0,
+    "explanation": "水位退去石頭顯露，比喻事情真相完全查明。"
+  },
+  {
+    "id": "zh_g6_q_6",
+    "grade": 6,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "吸取別人的長處來彌補自己的不足，稱為？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "剛愎自用",
+      "截長補短",
+      "固步自封",
+      "削足適履"
+    ],
+    "answerIndex": 1,
+    "explanation": "「截長補短」比喻取長補短。"
+  },
+  {
+    "id": "zh_g7_q_1",
+    "grade": 7,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "下列「  」中的國字讀音，哪一組完全正確？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "倔「強」脾氣：ㄑㄧㄤˊ",
+      "滿「載」而歸：ㄗㄞˋ",
+      "自怨自「艾」：ㄞˋ",
+      "粗「獷」豪邁：ㄎㄨㄤˋ"
+    ],
+    "answerIndex": 1,
+    "explanation": "裝載讀ㄗㄞˋ；倔強讀ㄐㄧㄤˋ；自怨自艾讀ㄧˋ；粗獷讀ㄍㄨㄤˇ。"
+  },
+  {
+    "id": "zh_g7_q_2",
+    "grade": 7,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "下列四個成語中，哪一個用字「完全正確」沒有錯別字？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "走頭無路",
+      "名符其實",
+      "按部就班",
+      "一愁莫展"
+    ],
+    "answerIndex": 2,
+    "explanation": "正確為：按「部」就班、走「投」無路、名「副」其實、一「籌」莫展。"
+  },
+  {
+    "id": "zh_g7_q_3",
+    "grade": 7,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "《論語》：「學而時習之，不亦說乎？」句中「說」字讀音與字義為？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "說話（ㄕㄨㄛ）",
+      "勸說（ㄕㄨㄟˋ）",
+      "脫落（ㄊㄨㄛ）",
+      "通「悅」（ㄩㄝˋ），喜悅"
+    ],
+    "answerIndex": 3,
+    "explanation": "「不亦說乎」之「說」通「悅」（音ㄩㄝˋ），喜悅之意。"
+  },
+  {
+    "id": "zh_g7_q_4",
+    "grade": 7,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "沈復《兒時記趣》：「昂首觀之，項為之強。」句中「項」是指？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "頸部後側（脖子）",
+      "頭頂",
+      "肩膀",
+      "雙眼"
+    ],
+    "answerIndex": 0,
+    "explanation": "「項」指頸項，抬頭看太久以致脖子僵硬（強，音ㄐㄧㄤˋ）。"
+  },
+  {
+    "id": "zh_g7_q_5",
+    "grade": 7,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "下列哪一個成語是用來形容「夏天」酷熱的景象？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "斗柄東指",
+      "鑠石流金",
+      "金風送爽",
+      "天寒地凍"
+    ],
+    "answerIndex": 1,
+    "explanation": "鑠石流金形容夏熱；斗柄東指為春、金風送爽為秋、天寒地凍為冬。"
+  },
+  {
+    "id": "zh_g7_q_6",
+    "grade": 7,
+    "subject": "chinese",
+    "difficulty": 3,
+    "prompt": "王安石〈泊船瓜洲〉：「春風又『綠』江南岸」，「綠」字屬於何種修辭？",
+    "ttsText": "",
+    "imageOrEmoji": "",
+    "options": [
+      "借代",
+      "頂真",
+      "轉品（形容詞轉動詞）",
+      "層遞"
+    ],
+    "answerIndex": 2,
+    "explanation": "「綠」原為形容詞，此處轉為動詞「吹綠」，屬於「轉品」。"
+  }
+]

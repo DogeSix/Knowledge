@@ -1,23 +1,23 @@
-const CACHE_NAME = "knowledge-hero-v2.0.0";
+const CACHE_NAME = "knowledge-hero-v2.1.0";
 const ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
   "./audio.js",
   "./data.js",
-  "./data/questions/staticBundle.js",
-  "./data/questions/english.json",
-  "./data/questions/chinese.json",
-  "./data/questions/math_word.json",
+  "./staticBundle.js",
+  "./english.json",
+  "./chinese.json",
+  "./math_word.json",
   "./mathGenerator.js",
   "./bossGenerator.js",
   "./questions.js",
   "./engine.js",
   "./app.js",
   "./manifest.json",
-  "./icons/app-icon.svg",
-  "./icons/apple-touch-icon.png",
-  "./icons/icon-512.png"
+  "./app-icon.svg",
+  "./apple-touch-icon.png",
+  "./icon-512.png"
 ];
 
 self.addEventListener("install", (event) => {

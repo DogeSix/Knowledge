@@ -57,10 +57,10 @@ const QuestionBank = (() => {
     math_word: (typeof STATIC_QUESTION_BANKS !== "undefined" && STATIC_QUESTION_BANKS.math_word) ? STATIC_QUESTION_BANKS.math_word.slice() : []
   };
 
-  // 若透過 HTTP/HTTPS 執行，優先非同步載入最新 /data/questions/*.json
+  // 若透過 HTTP/HTTPS 執行，優先非同步載入最新根目錄 *.json 題庫檔
   if (typeof window !== "undefined" && window.location && window.location.protocol.startsWith("http")) {
     ["english", "chinese", "math_word"].forEach((name) => {
-      fetch(`./data/questions/${name}.json`)
+      fetch(`./${name}.json`)
         .then((r) => (r.ok ? r.json() : null))
         .then((arr) => {
           if (Array.isArray(arr) && arr.length > 0) {

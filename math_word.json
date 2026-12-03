@@ -1,0 +1,240 @@
+[
+  {
+    "id": "mw_g1_1",
+    "grade": 1,
+    "subject": "math",
+    "difficulty": 2,
+    "prompt": "樹上原本有 8 隻小鳥，又飛來了 6 隻，現在樹上共有幾隻小鳥？",
+    "ttsText": "樹上原本有 8 隻小鳥，又飛來了 6 隻，現在樹上共有幾隻小鳥？",
+    "imageOrEmoji": "🐦",
+    "options": [
+      "12 隻",
+      "14 隻",
+      "13 隻",
+      "15 隻"
+    ],
+    "answerIndex": 1,
+    "explanation": "把原本的 8 隻加上飛來的 6 隻：8 + 6 = 14（隻）。"
+  },
+  {
+    "id": "mw_g1_2",
+    "grade": 1,
+    "subject": "math",
+    "difficulty": 2,
+    "prompt": "盤子裡有 15 顆草莓，妹妹吃掉 7 顆，還剩下幾顆草莓？",
+    "ttsText": "盤子裡有 15 顆草莓，妹妹吃掉 7 顆，還剩下幾顆草莓？",
+    "imageOrEmoji": "🍓",
+    "options": [
+      "7 顆",
+      "9 顆",
+      "8 顆",
+      "6 顆"
+    ],
+    "answerIndex": 2,
+    "explanation": "原有的減去吃掉的：15 - 7 = 8（顆）。"
+  },
+  {
+    "id": "mw_g2_1",
+    "grade": 2,
+    "subject": "math",
+    "difficulty": 2,
+    "prompt": "一盒彩色筆有 8 枝，老師買了 6 盒，一共有幾枝彩色筆？",
+    "ttsText": "",
+    "imageOrEmoji": "🖍️",
+    "options": [
+      "42 枝",
+      "54 枝",
+      "48 枝",
+      "14 枝"
+    ],
+    "answerIndex": 2,
+    "explanation": "每盒 8 枝，有 6 盒：8 × 6 = 48（枝）。"
+  },
+  {
+    "id": "mw_g2_2",
+    "grade": 2,
+    "subject": "math",
+    "difficulty": 3,
+    "prompt": "公車上原本有 34 人，到站後下車 16 人，公車上還剩幾人？",
+    "ttsText": "",
+    "imageOrEmoji": "🚌",
+    "options": [
+      "28 人",
+      "22 人",
+      "16 人",
+      "18 人"
+    ],
+    "answerIndex": 3,
+    "explanation": "34 - 16 = 18（人），個位不夠減記得向十位退 1 當 10。"
+  },
+  {
+    "id": "mw_g3_1",
+    "grade": 3,
+    "subject": "math",
+    "difficulty": 3,
+    "prompt": "把 38 顆糖果平分裝進 5 個袋子，每袋裝一樣多，最多裝幾顆？還剩幾顆？",
+    "ttsText": "",
+    "imageOrEmoji": "🍬",
+    "options": [
+      "每袋 7 顆，剩 2 顆",
+      "每袋 6 顆，剩 8 顆",
+      "每袋 8 顆，剩 2 顆",
+      "每袋 7 顆，剩 3 顆"
+    ],
+    "answerIndex": 3,
+    "explanation": "38 ÷ 5 = 7 餘 3，每袋裝 7 顆、還剩 3 顆。"
+  },
+  {
+    "id": "mw_g3_2",
+    "grade": 3,
+    "subject": "math",
+    "difficulty": 3,
+    "prompt": "一瓶果汁有 1 公升 350 毫升，合起來是多少毫升？",
+    "ttsText": "",
+    "imageOrEmoji": "🧃",
+    "options": [
+      "1350 毫升",
+      "135 毫升",
+      "1035 毫升",
+      "3500 毫升"
+    ],
+    "answerIndex": 0,
+    "explanation": "1 公升 = 1000 毫升，1000 + 350 = 1350 毫升。"
+  },
+  {
+    "id": "mw_g4_1",
+    "grade": 4,
+    "subject": "math",
+    "difficulty": 3,
+    "prompt": "小勇買了 1 本 120 元的書和 4 枝每枝 25 元的原子筆，共要付多少元？",
+    "ttsText": "",
+    "imageOrEmoji": "🛒",
+    "options": [
+      "220 元",
+      "580 元",
+      "145 元",
+      "240 元"
+    ],
+    "answerIndex": 0,
+    "explanation": "先乘後加：25 × 4 = 100，120 + 100 = 220 元。"
+  },
+  {
+    "id": "mw_g4_2",
+    "grade": 4,
+    "subject": "math",
+    "difficulty": 3,
+    "prompt": "正方形花圃的邊長是 15 公尺，繞花圃走一圈（周長）是多少公尺？",
+    "ttsText": "",
+    "imageOrEmoji": "🌷",
+    "options": [
+      "225 公尺",
+      "60 公尺",
+      "30 公尺",
+      "45 公尺"
+    ],
+    "answerIndex": 1,
+    "explanation": "正方形周長 = 邊長 × 4 = 15 × 4 = 60 公尺（225 是面積喔！）。"
+  },
+  {
+    "id": "mw_g5_1",
+    "grade": 5,
+    "subject": "math",
+    "difficulty": 4,
+    "prompt": "一條緞帶長 24 公分、另一條長 36 公分，想剪成一樣長且沒有剩餘的小段，每段最長幾公分？",
+    "ttsText": "",
+    "imageOrEmoji": "🎀",
+    "options": [
+      "6 公分",
+      "12 公分",
+      "8 公分",
+      "72 公分"
+    ],
+    "answerIndex": 1,
+    "explanation": "求 24 與 36 的最大公因數：(24, 36) = 12 公分。"
+  },
+  {
+    "id": "mw_g5_2",
+    "grade": 5,
+    "subject": "math",
+    "difficulty": 4,
+    "prompt": "長方體水族箱裡面長 40 公分、寬 25 公分、高 30 公分，容積是多少立方公分？",
+    "ttsText": "",
+    "imageOrEmoji": "🐠",
+    "options": [
+      "3000 立方公分",
+      "95 立方公分",
+      "30000 立方公分",
+      "12000 立方公分"
+    ],
+    "answerIndex": 2,
+    "explanation": "長方體體積 = 長 × 寬 × 高 = 40 × 25 × 30 = 1000 × 30 = 30000 立方公分。"
+  },
+  {
+    "id": "mw_g6_1",
+    "grade": 6,
+    "subject": "math",
+    "difficulty": 4,
+    "prompt": "火車以時速 90 公里行駛了 2 小時 20 分鐘，一共行駛了幾公里？",
+    "ttsText": "",
+    "imageOrEmoji": "🚄",
+    "options": [
+      "198 公里",
+      "200 公里",
+      "210 公里",
+      "180 公里"
+    ],
+    "answerIndex": 2,
+    "explanation": "20 分鐘 = 1/3 小時，90 × (2 + 1/3) = 180 + 30 = 210 公里。"
+  },
+  {
+    "id": "mw_g6_2",
+    "grade": 6,
+    "subject": "math",
+    "difficulty": 4,
+    "prompt": "成本 500 元的球鞋，加三成（30%）作為定價，定價是多少元？",
+    "ttsText": "",
+    "imageOrEmoji": "👟",
+    "options": [
+      "530 元",
+      "150 元",
+      "800 元",
+      "650 元"
+    ],
+    "answerIndex": 3,
+    "explanation": "加三成即 500 × (1 + 0.3) = 500 × 1.3 = 650 元。"
+  },
+  {
+    "id": "mw_g7_1",
+    "grade": 7,
+    "subject": "math",
+    "difficulty": 4,
+    "prompt": "玉山山頂凌晨氣溫為 -4°C，中午回升了 11°C，請問中午氣溫是幾度？",
+    "ttsText": "",
+    "imageOrEmoji": "🏔️",
+    "options": [
+      "-15°C",
+      "-7°C",
+      "15°C",
+      "7°C"
+    ],
+    "answerIndex": 3,
+    "explanation": "-4 + 11 = 7（°C）。"
+  },
+  {
+    "id": "mw_g7_2",
+    "grade": 7,
+    "subject": "math",
+    "difficulty": 4,
+    "prompt": "阿光買了 3 杯同價位的豆漿，付了 100 元找回 16 元，請問每杯豆漿幾元？",
+    "ttsText": "",
+    "imageOrEmoji": "🥛",
+    "options": [
+      "28 元",
+      "32 元",
+      "24 元",
+      "38 元"
+    ],
+    "answerIndex": 0,
+    "explanation": "設每杯 x 元：3x + 16 = 100 ⇒ 3x = 84 ⇒ x = 28 元。"
+  }
+]

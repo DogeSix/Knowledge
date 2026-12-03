@@ -1,0 +1,1816 @@
+[
+  {
+    "id": "en_g1_alpha_1",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 1,
+    "prompt": "大寫字母「A」對應的小寫字母是哪一個？",
+    "ttsText": "A",
+    "imageOrEmoji": "🔤",
+    "options": [
+      "e",
+      "a",
+      "o",
+      "c"
+    ],
+    "answerIndex": 1,
+    "explanation": "英文字母大寫「A」的小寫是「a」（Aa）。",
+    "formulaText": "A"
+  },
+  {
+    "id": "en_g1_alpha_2",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 1,
+    "prompt": "大寫字母「B」對應的小寫字母是哪一個？",
+    "ttsText": "B",
+    "imageOrEmoji": "🔤",
+    "options": [
+      "d",
+      "p",
+      "b",
+      "q"
+    ],
+    "answerIndex": 2,
+    "explanation": "英文字母大寫「B」的小寫是「b」（Bb）。",
+    "formulaText": "B"
+  },
+  {
+    "id": "en_g1_alpha_3",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 1,
+    "prompt": "大寫字母「D」對應的小寫字母是哪一個？",
+    "ttsText": "D",
+    "imageOrEmoji": "🔤",
+    "options": [
+      "b",
+      "p",
+      "q",
+      "d"
+    ],
+    "answerIndex": 3,
+    "explanation": "英文字母大寫「D」的小寫是「d」（Dd）。",
+    "formulaText": "D"
+  },
+  {
+    "id": "en_g1_alpha_4",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 1,
+    "prompt": "大寫字母「G」對應的小寫字母是哪一個？",
+    "ttsText": "G",
+    "imageOrEmoji": "🔤",
+    "options": [
+      "g",
+      "q",
+      "j",
+      "y"
+    ],
+    "answerIndex": 0,
+    "explanation": "英文字母大寫「G」的小寫是「g」（Gg）。",
+    "formulaText": "G"
+  },
+  {
+    "id": "en_g1_alpha_5",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 1,
+    "prompt": "大寫字母「M」對應的小寫字母是哪一個？",
+    "ttsText": "M",
+    "imageOrEmoji": "🔤",
+    "options": [
+      "n",
+      "m",
+      "w",
+      "u"
+    ],
+    "answerIndex": 1,
+    "explanation": "英文字母大寫「M」的小寫是「m」（Mm）。",
+    "formulaText": "M"
+  },
+  {
+    "id": "en_g1_alpha_6",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 1,
+    "prompt": "大寫字母「Q」對應的小寫字母是哪一個？",
+    "ttsText": "Q",
+    "imageOrEmoji": "🔤",
+    "options": [
+      "p",
+      "b",
+      "q",
+      "d"
+    ],
+    "answerIndex": 2,
+    "explanation": "英文字母大寫「Q」的小寫是「q」（Qq）。",
+    "formulaText": "Q"
+  },
+  {
+    "id": "en_g1_alpha_7",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 1,
+    "prompt": "大寫字母「R」對應的小寫字母是哪一個？",
+    "ttsText": "R",
+    "imageOrEmoji": "🔤",
+    "options": [
+      "n",
+      "h",
+      "k",
+      "r"
+    ],
+    "answerIndex": 3,
+    "explanation": "英文字母大寫「R」的小寫是「r」（Rr）。",
+    "formulaText": "R"
+  },
+  {
+    "id": "en_g1_pic_1",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "duck",
+    "imageOrEmoji": "🦆",
+    "options": [
+      "goat",
+      "duck",
+      "penguin",
+      "bear"
+    ],
+    "answerIndex": 1,
+    "explanation": "「鴨子」的英文單字是「duck」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "鴨子"
+  },
+  {
+    "id": "en_g1_spell_1",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "duck",
+    "imageOrEmoji": "🦆",
+    "options": [
+      "a",
+      "e",
+      "i",
+      "d"
+    ],
+    "answerIndex": 3,
+    "explanation": "「鴨子」拼法為「duck」，空格缺少的字母是「d」。",
+    "vocabLabel": "鴨子 [ _ u c k ]"
+  },
+  {
+    "id": "en_g1_pic_2",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "whale",
+    "imageOrEmoji": "🐋",
+    "options": [
+      "butterfly",
+      "kangaroo",
+      "whale",
+      "octopus"
+    ],
+    "answerIndex": 2,
+    "explanation": "「鯨魚」的英文單字是「whale」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "鯨魚"
+  },
+  {
+    "id": "en_g1_spell_2",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "whale",
+    "imageOrEmoji": "🐋",
+    "options": [
+      "w",
+      "a",
+      "e",
+      "i"
+    ],
+    "answerIndex": 0,
+    "explanation": "「鯨魚」拼法為「whale」，空格缺少的字母是「w」。",
+    "vocabLabel": "鯨魚 [ _ h a l e ]"
+  },
+  {
+    "id": "en_g1_pic_3",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "goat",
+    "imageOrEmoji": "🐐",
+    "options": [
+      "duck",
+      "lion",
+      "frog",
+      "goat"
+    ],
+    "answerIndex": 3,
+    "explanation": "「山羊」的英文單字是「goat」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "山羊"
+  },
+  {
+    "id": "en_g1_spell_3",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "goat",
+    "imageOrEmoji": "🐐",
+    "options": [
+      "a",
+      "g",
+      "e",
+      "i"
+    ],
+    "answerIndex": 1,
+    "explanation": "「山羊」拼法為「goat」，空格缺少的字母是「g」。",
+    "vocabLabel": "山羊 [ _ o a t ]"
+  },
+  {
+    "id": "en_g1_pic_4",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "bear",
+    "imageOrEmoji": "🐻",
+    "options": [
+      "bear",
+      "bird",
+      "fish",
+      "cat"
+    ],
+    "answerIndex": 0,
+    "explanation": "「熊」的英文單字是「bear」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "熊"
+  },
+  {
+    "id": "en_g1_spell_4",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "bear",
+    "imageOrEmoji": "🐻",
+    "options": [
+      "a",
+      "e",
+      "b",
+      "i"
+    ],
+    "answerIndex": 2,
+    "explanation": "「熊」拼法為「bear」，空格缺少的字母是「b」。",
+    "vocabLabel": "熊 [ _ e a r ]"
+  },
+  {
+    "id": "en_g1_pic_5",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "rabbit",
+    "imageOrEmoji": "🐰",
+    "options": [
+      "tiger",
+      "rabbit",
+      "monkey",
+      "dog"
+    ],
+    "answerIndex": 1,
+    "explanation": "「兔子」的英文單字是「rabbit」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "兔子"
+  },
+  {
+    "id": "en_g1_spell_5",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "rabbit",
+    "imageOrEmoji": "🐰",
+    "options": [
+      "a",
+      "e",
+      "i",
+      "r"
+    ],
+    "answerIndex": 3,
+    "explanation": "「兔子」拼法為「rabbit」，空格缺少的字母是「r」。",
+    "vocabLabel": "兔子 [ _ a b b i t ]"
+  },
+  {
+    "id": "en_g1_pic_6",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "lion",
+    "imageOrEmoji": "🦁",
+    "options": [
+      "pig",
+      "sheep",
+      "lion",
+      "duck"
+    ],
+    "answerIndex": 2,
+    "explanation": "「獅子」的英文單字是「lion」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "獅子"
+  },
+  {
+    "id": "en_g1_spell_6",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "lion",
+    "imageOrEmoji": "🦁",
+    "options": [
+      "l",
+      "a",
+      "e",
+      "i"
+    ],
+    "answerIndex": 0,
+    "explanation": "「獅子」拼法為「lion」，空格缺少的字母是「l」。",
+    "vocabLabel": "獅子 [ _ i o n ]"
+  },
+  {
+    "id": "en_g1_pic_7",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "monkey",
+    "imageOrEmoji": "🐵",
+    "options": [
+      "whale",
+      "horse",
+      "turtle",
+      "monkey"
+    ],
+    "answerIndex": 3,
+    "explanation": "「猴子」的英文單字是「monkey」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "猴子"
+  },
+  {
+    "id": "en_g1_spell_7",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "monkey",
+    "imageOrEmoji": "🐵",
+    "options": [
+      "a",
+      "m",
+      "e",
+      "i"
+    ],
+    "answerIndex": 1,
+    "explanation": "「猴子」拼法為「monkey」，空格缺少的字母是「m」。",
+    "vocabLabel": "猴子 [ _ o n k e y ]"
+  },
+  {
+    "id": "en_g1_pic_8",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "frog",
+    "imageOrEmoji": "🐸",
+    "options": [
+      "frog",
+      "bear",
+      "cat",
+      "goat"
+    ],
+    "answerIndex": 0,
+    "explanation": "「青蛙」的英文單字是「frog」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "青蛙"
+  },
+  {
+    "id": "en_g1_spell_8",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "frog",
+    "imageOrEmoji": "🐸",
+    "options": [
+      "a",
+      "e",
+      "f",
+      "i"
+    ],
+    "answerIndex": 2,
+    "explanation": "「青蛙」拼法為「frog」，空格缺少的字母是「f」。",
+    "vocabLabel": "青蛙 [ _ r o g ]"
+  },
+  {
+    "id": "en_g1_pic_9",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個水果的英文是什麼？",
+    "ttsText": "apple",
+    "imageOrEmoji": "🍎",
+    "options": [
+      "banana",
+      "apple",
+      "orange",
+      "grape"
+    ],
+    "answerIndex": 1,
+    "explanation": "「蘋果」的英文單字是「apple」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "蘋果"
+  },
+  {
+    "id": "en_g1_spell_9",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "apple",
+    "imageOrEmoji": "🍎",
+    "options": [
+      "e",
+      "i",
+      "o",
+      "a"
+    ],
+    "answerIndex": 3,
+    "explanation": "「蘋果」拼法為「apple」，空格缺少的字母是「a」。",
+    "vocabLabel": "蘋果 [ _ p p l e ]"
+  },
+  {
+    "id": "en_g1_pic_10",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個水果的英文是什麼？",
+    "ttsText": "banana",
+    "imageOrEmoji": "🍌",
+    "options": [
+      "apple",
+      "peach",
+      "milk",
+      "banana"
+    ],
+    "answerIndex": 3,
+    "explanation": "「香蕉」的英文單字是「banana」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "香蕉"
+  },
+  {
+    "id": "en_g1_spell_10",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "banana",
+    "imageOrEmoji": "🍌",
+    "options": [
+      "a",
+      "b",
+      "e",
+      "i"
+    ],
+    "answerIndex": 1,
+    "explanation": "「香蕉」拼法為「banana」，空格缺少的字母是「b」。",
+    "vocabLabel": "香蕉 [ _ a n a n a ]"
+  },
+  {
+    "id": "en_g1_pic_11",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個水果的英文是什麼？",
+    "ttsText": "orange",
+    "imageOrEmoji": "🍊",
+    "options": [
+      "orange",
+      "cake",
+      "egg",
+      "pear"
+    ],
+    "answerIndex": 0,
+    "explanation": "「柳丁」的英文單字是「orange」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "柳丁"
+  },
+  {
+    "id": "en_g1_spell_11",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "orange",
+    "imageOrEmoji": "🍊",
+    "options": [
+      "a",
+      "e",
+      "o",
+      "i"
+    ],
+    "answerIndex": 2,
+    "explanation": "「柳丁」拼法為「orange」，空格缺少的字母是「o」。",
+    "vocabLabel": "柳丁 [ _ r a n g e ]"
+  },
+  {
+    "id": "en_g1_pic_12",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個食物的英文是什麼？",
+    "ttsText": "milk",
+    "imageOrEmoji": "🥛",
+    "options": [
+      "egg",
+      "milk",
+      "rice",
+      "bread"
+    ],
+    "answerIndex": 1,
+    "explanation": "「牛奶」的英文單字是「milk」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "牛奶"
+  },
+  {
+    "id": "en_g1_spell_12",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "milk",
+    "imageOrEmoji": "🥛",
+    "options": [
+      "a",
+      "e",
+      "i",
+      "m"
+    ],
+    "answerIndex": 3,
+    "explanation": "「牛奶」拼法為「milk」，空格缺少的字母是「m」。",
+    "vocabLabel": "牛奶 [ _ i l k ]"
+  },
+  {
+    "id": "en_g1_pic_13",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個食物的英文是什麼？",
+    "ttsText": "cake",
+    "imageOrEmoji": "🍰",
+    "options": [
+      "milk",
+      "book",
+      "cake",
+      "sun"
+    ],
+    "answerIndex": 2,
+    "explanation": "「蛋糕」的英文單字是「cake」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "蛋糕"
+  },
+  {
+    "id": "en_g1_spell_13",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "cake",
+    "imageOrEmoji": "🍰",
+    "options": [
+      "c",
+      "a",
+      "e",
+      "i"
+    ],
+    "answerIndex": 0,
+    "explanation": "「蛋糕」拼法為「cake」，空格缺少的字母是「c」。",
+    "vocabLabel": "蛋糕 [ _ a k e ]"
+  },
+  {
+    "id": "en_g1_pic_14",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個生活用品的英文是什麼？",
+    "ttsText": "book",
+    "imageOrEmoji": "📖",
+    "options": [
+      "bag",
+      "pen",
+      "bus",
+      "book"
+    ],
+    "answerIndex": 3,
+    "explanation": "「書本」的英文單字是「book」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "書本"
+  },
+  {
+    "id": "en_g1_spell_14",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "book",
+    "imageOrEmoji": "📖",
+    "options": [
+      "a",
+      "b",
+      "e",
+      "i"
+    ],
+    "answerIndex": 1,
+    "explanation": "「書本」拼法為「book」，空格缺少的字母是「b」。",
+    "vocabLabel": "書本 [ _ o o k ]"
+  },
+  {
+    "id": "en_g1_pic_15",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個生活用品的英文是什麼？",
+    "ttsText": "pencil",
+    "imageOrEmoji": "✏️",
+    "options": [
+      "pencil",
+      "ruler",
+      "chair",
+      "clock"
+    ],
+    "answerIndex": 0,
+    "explanation": "「鉛筆」的英文單字是「pencil」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "鉛筆"
+  },
+  {
+    "id": "en_g1_spell_15",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "pencil",
+    "imageOrEmoji": "✏️",
+    "options": [
+      "a",
+      "e",
+      "p",
+      "i"
+    ],
+    "answerIndex": 2,
+    "explanation": "「鉛筆」拼法為「pencil」，空格缺少的字母是「p」。",
+    "vocabLabel": "鉛筆 [ _ e n c i l ]"
+  },
+  {
+    "id": "en_g1_pic_16",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個自然的英文是什麼？",
+    "ttsText": "sun",
+    "imageOrEmoji": "☀️",
+    "options": [
+      "moon",
+      "sun",
+      "star",
+      "tree"
+    ],
+    "answerIndex": 1,
+    "explanation": "「太陽」的英文單字是「sun」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "太陽"
+  },
+  {
+    "id": "en_g1_spell_16",
+    "grade": 1,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "sun",
+    "imageOrEmoji": "☀️",
+    "options": [
+      "a",
+      "e",
+      "i",
+      "s"
+    ],
+    "answerIndex": 3,
+    "explanation": "「太陽」拼法為「sun」，空格缺少的字母是「s」。",
+    "vocabLabel": "太陽 [ _ u n ]"
+  },
+  {
+    "id": "en_g2_pic_17",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "penguin",
+    "imageOrEmoji": "🐧",
+    "options": [
+      "dolphin",
+      "penguin",
+      "giraffe",
+      "duck"
+    ],
+    "answerIndex": 1,
+    "explanation": "「企鵝」的英文單字是「penguin」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "企鵝"
+  },
+  {
+    "id": "en_g2_spell_17",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "penguin",
+    "imageOrEmoji": "🐧",
+    "options": [
+      "a",
+      "i",
+      "o",
+      "e"
+    ],
+    "answerIndex": 3,
+    "explanation": "「企鵝」拼法為「penguin」，空格缺少的字母是「e」。",
+    "vocabLabel": "企鵝 [ p _ n g u i n ]"
+  },
+  {
+    "id": "en_g2_pic_18",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "butterfly",
+    "imageOrEmoji": "🦋",
+    "options": [
+      "kangaroo",
+      "octopus",
+      "butterfly",
+      "rabbit"
+    ],
+    "answerIndex": 2,
+    "explanation": "「蝴蝶」的英文單字是「butterfly」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "蝴蝶"
+  },
+  {
+    "id": "en_g2_spell_18",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "butterfly",
+    "imageOrEmoji": "🦋",
+    "options": [
+      "u",
+      "a",
+      "e",
+      "i"
+    ],
+    "answerIndex": 0,
+    "explanation": "「蝴蝶」拼法為「butterfly」，空格缺少的字母是「u」。",
+    "vocabLabel": "蝴蝶 [ b _ t t e r f l y ]"
+  },
+  {
+    "id": "en_g2_pic_19",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "kangaroo",
+    "imageOrEmoji": "🦘",
+    "options": [
+      "elephant",
+      "monkey",
+      "tiger",
+      "kangaroo"
+    ],
+    "answerIndex": 3,
+    "explanation": "「袋鼠」的英文單字是「kangaroo」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "袋鼠"
+  },
+  {
+    "id": "en_g2_spell_19",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "kangaroo",
+    "imageOrEmoji": "🦘",
+    "options": [
+      "e",
+      "a",
+      "i",
+      "o"
+    ],
+    "answerIndex": 1,
+    "explanation": "「袋鼠」拼法為「kangaroo」，空格缺少的字母是「a」。",
+    "vocabLabel": "袋鼠 [ k _ n g a r o o ]"
+  },
+  {
+    "id": "en_g2_pic_20",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "octopus",
+    "imageOrEmoji": "🐙",
+    "options": [
+      "whale",
+      "octopus",
+      "turtle",
+      "fish"
+    ],
+    "answerIndex": 1,
+    "explanation": "「章魚」的英文單字是「octopus」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "章魚"
+  },
+  {
+    "id": "en_g2_spell_20",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "octopus",
+    "imageOrEmoji": "🐙",
+    "options": [
+      "a",
+      "e",
+      "i",
+      "c"
+    ],
+    "answerIndex": 3,
+    "explanation": "「章魚」拼法為「octopus」，空格缺少的字母是「c」。",
+    "vocabLabel": "章魚 [ o _ t o p u s ]"
+  },
+  {
+    "id": "en_g2_pic_21",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "elephant",
+    "imageOrEmoji": "🐘",
+    "options": [
+      "giraffe",
+      "horse",
+      "elephant",
+      "bear"
+    ],
+    "answerIndex": 2,
+    "explanation": "「大象」的英文單字是「elephant」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "大象"
+  },
+  {
+    "id": "en_g2_spell_21",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "elephant",
+    "imageOrEmoji": "🐘",
+    "options": [
+      "l",
+      "a",
+      "e",
+      "i"
+    ],
+    "answerIndex": 0,
+    "explanation": "「大象」拼法為「elephant」，空格缺少的字母是「l」。",
+    "vocabLabel": "大象 [ e _ e p h a n t ]"
+  },
+  {
+    "id": "en_g2_pic_22",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個動物的英文是什麼？",
+    "ttsText": "turtle",
+    "imageOrEmoji": "🐢",
+    "options": [
+      "frog",
+      "sheep",
+      "pig",
+      "turtle"
+    ],
+    "answerIndex": 3,
+    "explanation": "「烏龜」的英文單字是「turtle」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "烏龜"
+  },
+  {
+    "id": "en_g2_spell_22",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "turtle",
+    "imageOrEmoji": "🐢",
+    "options": [
+      "a",
+      "u",
+      "e",
+      "i"
+    ],
+    "answerIndex": 1,
+    "explanation": "「烏龜」拼法為「turtle」，空格缺少的字母是「u」。",
+    "vocabLabel": "烏龜 [ t _ r t l e ]"
+  },
+  {
+    "id": "en_g2_pic_23",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個水果的英文是什麼？",
+    "ttsText": "watermelon",
+    "imageOrEmoji": "🍉",
+    "options": [
+      "watermelon",
+      "strawberry",
+      "pineapple",
+      "banana"
+    ],
+    "answerIndex": 0,
+    "explanation": "「西瓜」的英文單字是「watermelon」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "西瓜"
+  },
+  {
+    "id": "en_g2_spell_23",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "watermelon",
+    "imageOrEmoji": "🍉",
+    "options": [
+      "e",
+      "i",
+      "a",
+      "o"
+    ],
+    "answerIndex": 2,
+    "explanation": "「西瓜」拼法為「watermelon」，空格缺少的字母是「a」。",
+    "vocabLabel": "西瓜 [ w _ t e r m e l o n ]"
+  },
+  {
+    "id": "en_g2_pic_24",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個水果的英文是什麼？",
+    "ttsText": "grape",
+    "imageOrEmoji": "🍇",
+    "options": [
+      "peach",
+      "grape",
+      "apple",
+      "orange"
+    ],
+    "answerIndex": 1,
+    "explanation": "「葡萄」的英文單字是「grape」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "葡萄"
+  },
+  {
+    "id": "en_g2_spell_24",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "grape",
+    "imageOrEmoji": "🍇",
+    "options": [
+      "a",
+      "e",
+      "i",
+      "r"
+    ],
+    "answerIndex": 3,
+    "explanation": "「葡萄」拼法為「grape」，空格缺少的字母是「r」。",
+    "vocabLabel": "葡萄 [ g _ a p e ]"
+  },
+  {
+    "id": "en_g2_pic_25",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個生活用品的英文是什麼？",
+    "ttsText": "umbrella",
+    "imageOrEmoji": "☂️",
+    "options": [
+      "clock",
+      "chair",
+      "umbrella",
+      "ruler"
+    ],
+    "answerIndex": 2,
+    "explanation": "「雨傘」的英文單字是「umbrella」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "雨傘"
+  },
+  {
+    "id": "en_g2_spell_25",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "umbrella",
+    "imageOrEmoji": "☂️",
+    "options": [
+      "m",
+      "a",
+      "e",
+      "i"
+    ],
+    "answerIndex": 0,
+    "explanation": "「雨傘」拼法為「umbrella」，空格缺少的字母是「m」。",
+    "vocabLabel": "雨傘 [ u _ b r e l l a ]"
+  },
+  {
+    "id": "en_g2_pic_26",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個交通工具的英文是什麼？",
+    "ttsText": "train",
+    "imageOrEmoji": "🚂",
+    "options": [
+      "bus",
+      "car",
+      "bicycle",
+      "train"
+    ],
+    "answerIndex": 3,
+    "explanation": "「火車」的英文單字是「train」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "火車"
+  },
+  {
+    "id": "en_g2_spell_26",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "train",
+    "imageOrEmoji": "🚂",
+    "options": [
+      "a",
+      "r",
+      "e",
+      "i"
+    ],
+    "answerIndex": 1,
+    "explanation": "「火車」拼法為「train」，空格缺少的字母是「r」。",
+    "vocabLabel": "火車 [ t _ a i n ]"
+  },
+  {
+    "id": "en_g2_pic_27",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個自然的英文是什麼？",
+    "ttsText": "rainbow",
+    "imageOrEmoji": "🌈",
+    "options": [
+      "rainbow",
+      "flower",
+      "cloud",
+      "star"
+    ],
+    "answerIndex": 0,
+    "explanation": "「彩虹」的英文單字是「rainbow」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "彩虹"
+  },
+  {
+    "id": "en_g2_spell_27",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "rainbow",
+    "imageOrEmoji": "🌈",
+    "options": [
+      "e",
+      "i",
+      "a",
+      "o"
+    ],
+    "answerIndex": 2,
+    "explanation": "「彩虹」拼法為「rainbow」，空格缺少的字母是「a」。",
+    "vocabLabel": "彩虹 [ r _ i n b o w ]"
+  },
+  {
+    "id": "en_g2_pic_28",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 2,
+    "prompt": "這個食物的英文是什麼？",
+    "ttsText": "bread",
+    "imageOrEmoji": "🍞",
+    "options": [
+      "rice",
+      "bread",
+      "cake",
+      "egg"
+    ],
+    "answerIndex": 1,
+    "explanation": "「麵包」的英文單字是「bread」，點擊「聽聽看」可練習標準發音！",
+    "vocabLabel": "麵包"
+  },
+  {
+    "id": "en_g2_spell_28",
+    "grade": 2,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "先按「聽聽看」聽發音，空格缺少哪一個字母？",
+    "ttsText": "bread",
+    "imageOrEmoji": "🍞",
+    "options": [
+      "a",
+      "e",
+      "i",
+      "r"
+    ],
+    "answerIndex": 3,
+    "explanation": "「麵包」拼法為「bread」，空格缺少的字母是「r」。",
+    "vocabLabel": "麵包 [ b _ e a d ]"
+  },
+  {
+    "id": "en_g3_sent_1",
+    "grade": 3,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "How ___ are you? — I am nine years old.",
+    "ttsText": "How old are you? I am nine years old.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "are",
+      "fine",
+      "tall",
+      "old"
+    ],
+    "answerIndex": 3,
+    "explanation": "詢問年齡用「How old are you?」。"
+  },
+  {
+    "id": "en_g3_sent_2",
+    "grade": 3,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "What ___ this? — It is a cute rabbit.",
+    "ttsText": "What is this? It is a cute rabbit.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "is",
+      "am",
+      "are",
+      "be"
+    ],
+    "answerIndex": 0,
+    "explanation": "單數代名詞 this 搭配 be 動詞「is」。"
+  },
+  {
+    "id": "en_g3_sent_3",
+    "grade": 3,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "___ you swim? — Yes, I can.",
+    "ttsText": "Can you swim? Yes, I can.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "Are",
+      "Can",
+      "Do",
+      "Is"
+    ],
+    "answerIndex": 1,
+    "explanation": "回答為 Yes, I can.，問句開頭助動詞用「Can」。"
+  },
+  {
+    "id": "en_g3_sent_4",
+    "grade": 3,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Look! It is ___ elephant.",
+    "ttsText": "Look! It is an elephant.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "a",
+      "two",
+      "an",
+      "theirs"
+    ],
+    "answerIndex": 2,
+    "explanation": "elephant 字首為母音發音，單數冠詞用「an」。"
+  },
+  {
+    "id": "en_g3_sent_5",
+    "grade": 3,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Where is my pencil? — It is ___ the desk.",
+    "ttsText": "Where is my pencil? It is on the desk.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "who",
+      "what",
+      "sing",
+      "on"
+    ],
+    "answerIndex": 3,
+    "explanation": "on the desk 表示「在書桌上」。"
+  },
+  {
+    "id": "en_g3_sent_6",
+    "grade": 3,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Nice to ___ you, Amy!",
+    "ttsText": "Nice to meet you, Amy!",
+    "imageOrEmoji": "📘",
+    "options": [
+      "meet",
+      "meat",
+      "eat",
+      "read"
+    ],
+    "answerIndex": 0,
+    "explanation": "初次見面問候語為「Nice to meet you!」。"
+  },
+  {
+    "id": "en_g3_sent_7",
+    "grade": 3,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "What color is the banana? — It's ___.",
+    "ttsText": "What color is the banana? It's yellow.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "apple",
+      "yellow",
+      "happy",
+      "seven"
+    ],
+    "answerIndex": 1,
+    "explanation": "What color 詢問顏色，yellow 是黃色。"
+  },
+  {
+    "id": "en_g3_sent_8",
+    "grade": 3,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "I ___ a brave student.",
+    "ttsText": "I am a brave student.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "does"
+    ],
+    "answerIndex": 2,
+    "explanation": "主詞 I 搭配 be 動詞「am」。"
+  },
+  {
+    "id": "en_g4_sent_1",
+    "grade": 4,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "___ many apples are there on the table?",
+    "ttsText": "How many apples are there on the table?",
+    "imageOrEmoji": "📘",
+    "options": [
+      "What",
+      "Where",
+      "How",
+      "Who"
+    ],
+    "answerIndex": 2,
+    "explanation": "詢問可數名詞數量用「How many」。"
+  },
+  {
+    "id": "en_g4_sent_2",
+    "grade": 4,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "My sister ___ to school at 7:30 every morning.",
+    "ttsText": "My sister goes to school at seven thirty every morning.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "go",
+      "going",
+      "to go",
+      "goes"
+    ],
+    "answerIndex": 3,
+    "explanation": "第三人稱單數 My sister 的現在簡單式動詞加 es 為「goes」。"
+  },
+  {
+    "id": "en_g4_sent_3",
+    "grade": 4,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "What is Leo doing? — He ___ drawing a dragon.",
+    "ttsText": "What is Leo doing? He is drawing a dragon.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "is",
+      "am",
+      "are",
+      "does"
+    ],
+    "answerIndex": 0,
+    "explanation": "現在進行式 He 搭配「is + V-ing」。"
+  },
+  {
+    "id": "en_g4_sent_4",
+    "grade": 4,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "How's the ___ today? — It is sunny and warm.",
+    "ttsText": "How's the weather today? It is sunny and warm.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "water",
+      "weather",
+      "window",
+      "winter"
+    ],
+    "answerIndex": 1,
+    "explanation": "回答晴朗溫暖，問句詢問天氣「weather」。"
+  },
+  {
+    "id": "en_g4_sent_5",
+    "grade": 4,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Whose cap is that? — It's ___ cap.",
+    "ttsText": "Whose cap is that? It's Kevin's cap.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "Kevin",
+      "he",
+      "Kevin's",
+      "she"
+    ],
+    "answerIndex": 2,
+    "explanation": "Whose 詢問「誰的」，回答使用所有格「Kevin's」。"
+  },
+  {
+    "id": "en_g4_sent_6",
+    "grade": 4,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Do you like strawberries? — Yes, I ___.",
+    "ttsText": "Do you like strawberries? Yes, I do.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "am",
+      "can",
+      "does",
+      "do"
+    ],
+    "answerIndex": 3,
+    "explanation": "Do 問句簡答用「Yes, I do.」。"
+  },
+  {
+    "id": "en_g4_sent_7",
+    "grade": 4,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Let's ___ basketball after school!",
+    "ttsText": "Let's play basketball after school!",
+    "imageOrEmoji": "📘",
+    "options": [
+      "play",
+      "plays",
+      "playing",
+      "played"
+    ],
+    "answerIndex": 0,
+    "explanation": "Let's 後面接「原形動詞 play」。"
+  },
+  {
+    "id": "en_g4_sent_8",
+    "grade": 4,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "There are three ___ on the chair.",
+    "ttsText": "There are three boxes on the chair.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "box",
+      "boxes",
+      "boxs",
+      "a box"
+    ],
+    "answerIndex": 1,
+    "explanation": "three 為複數，字尾 x 的名詞複數加 es 為「boxes」。"
+  },
+  {
+    "id": "en_g5_sent_1",
+    "grade": 5,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Does Jenny ___ English books every night?",
+    "ttsText": "Does Jenny read English books every night?",
+    "imageOrEmoji": "📘",
+    "options": [
+      "reads",
+      "read",
+      "reading",
+      "to read"
+    ],
+    "answerIndex": 1,
+    "explanation": "助動詞 Does 後面動詞恢復原形「read」。"
+  },
+  {
+    "id": "en_g5_sent_2",
+    "grade": 5,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "We usually go to the beach ___ summer.",
+    "ttsText": "We usually go to the beach in summer.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "under"
+    ],
+    "answerIndex": 2,
+    "explanation": "季節名稱前面搭配介系詞「in」。"
+  },
+  {
+    "id": "en_g5_sent_3",
+    "grade": 5,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "The movie starts ___ seven thirty.",
+    "ttsText": "The movie starts at seven thirty.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "in",
+      "on",
+      "for",
+      "at"
+    ],
+    "answerIndex": 3,
+    "explanation": "明確幾點幾分前面搭配介系詞「at」。"
+  },
+  {
+    "id": "en_g5_sent_4",
+    "grade": 5,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "___ much is this dictionary? — It's 450 dollars.",
+    "ttsText": "How much is this dictionary? It's four hundred fifty dollars.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "How",
+      "What",
+      "Which",
+      "Who"
+    ],
+    "answerIndex": 0,
+    "explanation": "詢問價格用「How much」。"
+  },
+  {
+    "id": "en_g5_sent_5",
+    "grade": 5,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "My mom ___ delicious noodles last night.",
+    "ttsText": "My mom cooked delicious noodles last night.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "cook",
+      "cooked",
+      "cooks",
+      "cooking"
+    ],
+    "answerIndex": 1,
+    "explanation": "last night 為過去時間，動詞用過去式「cooked」。"
+  },
+  {
+    "id": "en_g5_sent_6",
+    "grade": 5,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "I have a bad toothache. I need to see a ___.",
+    "ttsText": "I have a bad toothache. I need to see a dentist.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "farmer",
+      "driver",
+      "dentist",
+      "baker"
+    ],
+    "answerIndex": 2,
+    "explanation": "牙痛（toothache）要看牙醫「dentist」。"
+  },
+  {
+    "id": "en_g5_sent_7",
+    "grade": 5,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "We have a music class ___ Friday afternoon.",
+    "ttsText": "We have a music class on Friday afternoon.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "in",
+      "at",
+      "to",
+      "on"
+    ],
+    "answerIndex": 3,
+    "explanation": "特定星期幾或特定某天的下午搭配介系詞「on」。"
+  },
+  {
+    "id": "en_g5_sent_8",
+    "grade": 5,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "How ___ juice do you want?",
+    "ttsText": "How much juice do you want?",
+    "imageOrEmoji": "📘",
+    "options": [
+      "much",
+      "many",
+      "tall",
+      "old"
+    ],
+    "answerIndex": 0,
+    "explanation": "juice 為不可數名詞，詢問數量用「How much」。"
+  },
+  {
+    "id": "en_g6_sent_1",
+    "grade": 6,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Lucas ___ to the science museum yesterday.",
+    "ttsText": "Lucas went to the science museum yesterday.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "went",
+      "go",
+      "goes",
+      "going"
+    ],
+    "answerIndex": 0,
+    "explanation": "yesterday 為過去時間，go 的過去式為「went」。"
+  },
+  {
+    "id": "en_g6_sent_2",
+    "grade": 6,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Did you ___ your homework last night?",
+    "ttsText": "Did you finish your homework last night?",
+    "imageOrEmoji": "📘",
+    "options": [
+      "finished",
+      "finish",
+      "finishes",
+      "finishing"
+    ],
+    "answerIndex": 1,
+    "explanation": "過去式助動詞 Did 後面接原形動詞「finish」。"
+  },
+  {
+    "id": "en_g6_sent_3",
+    "grade": 6,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "The bakery is ___ the bank and the bookstore.",
+    "ttsText": "The bakery is between the bank and the bookstore.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "next",
+      "in front",
+      "between",
+      "under"
+    ],
+    "answerIndex": 2,
+    "explanation": "between A and B 代表「在 A 與 B 之間」。"
+  },
+  {
+    "id": "en_g6_sent_4",
+    "grade": 6,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "They ___ going to climb the mountain tomorrow.",
+    "ttsText": "They are going to climb the mountain tomorrow.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "is",
+      "am",
+      "do",
+      "are"
+    ],
+    "answerIndex": 3,
+    "explanation": "未來式 be going to，主詞 They 搭配「are」。"
+  },
+  {
+    "id": "en_g6_sent_5",
+    "grade": 6,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Which animal do you like ___, dogs or cats?",
+    "ttsText": "Which animal do you like better, dogs or cats?",
+    "imageOrEmoji": "📘",
+    "options": [
+      "better",
+      "good",
+      "very",
+      "many"
+    ],
+    "answerIndex": 0,
+    "explanation": "兩者之間比較更喜歡哪一個用比較級「better」。"
+  },
+  {
+    "id": "en_g6_sent_6",
+    "grade": 6,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Go straight ___ two blocks and turn right.",
+    "ttsText": "Go straight for two blocks and turn right.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "at",
+      "for",
+      "on",
+      "in"
+    ],
+    "answerIndex": 1,
+    "explanation": "直走幾個街口用「Go straight for + 街口數」。"
+  },
+  {
+    "id": "en_g6_sent_7",
+    "grade": 6,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "This adventure book is very ___. I love it!",
+    "ttsText": "This adventure book is very exciting. I love it!",
+    "imageOrEmoji": "📘",
+    "options": [
+      "bored",
+      "thirsty",
+      "exciting",
+      "cloudy"
+    ],
+    "answerIndex": 2,
+    "explanation": "形容書本令人興奮有趣用「exciting」。"
+  },
+  {
+    "id": "en_g6_sent_8",
+    "grade": 6,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Emma didn't ___ TV yesterday evening.",
+    "ttsText": "Emma didn't watch TV yesterday evening.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "watched",
+      "watches",
+      "watching",
+      "watch"
+    ],
+    "answerIndex": 3,
+    "explanation": "否定助動詞 didn't 後接原形動詞「watch」。"
+  },
+  {
+    "id": "en_g7_sent_1",
+    "grade": 7,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Please ___ quiet in the library.",
+    "ttsText": "Please be quiet in the library.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "are",
+      "is",
+      "do",
+      "be"
+    ],
+    "answerIndex": 3,
+    "explanation": "祈使句以原形動詞開頭，形容詞 quiet 搭配原形「be」。"
+  },
+  {
+    "id": "en_g7_sent_2",
+    "grade": 7,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "David ___ late for class. He is always early.",
+    "ttsText": "David is never late for class.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "is never",
+      "never is",
+      "doesn't never",
+      "never does"
+    ],
+    "answerIndex": 0,
+    "explanation": "頻率副詞放在「be 動詞之後、一般動詞之前」，故為 is never。"
+  },
+  {
+    "id": "en_g7_sent_3",
+    "grade": 7,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "This umbrella isn't mine. Is it ___?",
+    "ttsText": "This umbrella isn't mine. Is it yours?",
+    "imageOrEmoji": "📘",
+    "options": [
+      "your",
+      "yours",
+      "you",
+      "me"
+    ],
+    "answerIndex": 1,
+    "explanation": "後面無名詞時使用所有格代名詞「yours」（= your umbrella）。"
+  },
+  {
+    "id": "en_g7_sent_4",
+    "grade": 7,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "There ___ a big concert next Saturday.",
+    "ttsText": "There will be a big concert next Saturday.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "will have",
+      "is going to have",
+      "will be",
+      "are"
+    ],
+    "answerIndex": 2,
+    "explanation": "表示「將會有……」英文用「There will be」，不可用 There will have。"
+  },
+  {
+    "id": "en_g7_sent_5",
+    "grade": 7,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "How ___ do you exercise? — Three times a week.",
+    "ttsText": "How often do you exercise? Three times a week.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "long",
+      "many",
+      "soon",
+      "often"
+    ],
+    "answerIndex": 3,
+    "explanation": "詢問頻率（一週三次）用「How often」。"
+  },
+  {
+    "id": "en_g7_sent_6",
+    "grade": 7,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "Cindy enjoys ___ the violin in her free time.",
+    "ttsText": "Cindy enjoys playing the violin in her free time.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "playing",
+      "play",
+      "to play",
+      "played"
+    ],
+    "answerIndex": 0,
+    "explanation": "動詞 enjoy 後面須接動名詞「V-ing（playing）」。"
+  },
+  {
+    "id": "en_g7_sent_7",
+    "grade": 7,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "The box is too heavy for the little kid ___ carry.",
+    "ttsText": "The box is too heavy for the little kid to carry.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "for",
+      "to",
+      "so",
+      "that"
+    ],
+    "answerIndex": 1,
+    "explanation": "「too + adj. + to + V」表示「太……以至於無法……」。"
+  },
+  {
+    "id": "en_g7_sent_8",
+    "grade": 7,
+    "subject": "english",
+    "difficulty": 3,
+    "prompt": "___ touch the hot stove! It's dangerous.",
+    "ttsText": "Don't touch the hot stove! It's dangerous.",
+    "imageOrEmoji": "📘",
+    "options": [
+      "Not",
+      "Aren't",
+      "Don't",
+      "Doesn't"
+    ],
+    "answerIndex": 2,
+    "explanation": "否定祈使句以「Don't + 原形動詞」開頭。"
+  }
+]
